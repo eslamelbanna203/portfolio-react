@@ -15,7 +15,7 @@
     "I have also gained a solid foundation in web technologies. I am always eager to learn new technologies and techniques to enhance my skillset.",
   ],
   socials: [
-    { label: "GitHub", url: "https://github.com/EslamElbanna15" },
+    { label: "GitHub", url: "https://github.com/eslamgamal23-pop" },
     {
       label: "LinkedIn",
       url: "https://www.linkedin.com/in/eslam-elbanna-a83b8236b/",
