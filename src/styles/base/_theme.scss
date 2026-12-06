@@ -1,0 +1,29 @@
+// Design tokens for light/dark. Components use var(--app-*), never hardcoded colors.
+
+:root {
+  --app-bg: #ffffff;
+  --app-surface: #f2fbf8;
+  --app-text: #{$brand-navy};
+  --app-muted: #5e5e61;
+  --app-accent: #{$brand-teal-dark};
+  --app-border: #cccccc;
+
+  --bs-body-bg: var(--app-bg);
+  --bs-body-color: var(--app-text);
+}
+
+[data-bs-theme="dark"] {
+  --app-bg: #0b1417;
+  --app-surface: #14242a;
+  --app-text: #e6f4f7;
+  --app-muted: #a9b4b8;
+  --app-accent: #{$brand-teal};
+  --app-border: #25373d;
+
+  --bs-body-bg: var(--app-bg);
+  --bs-body-color: var(--app-text);
+  --bs-primary: #{$brand-teal};
+  --bs-primary-rgb: 32, 201, 151;
+  --bs-link-color: #{$brand-teal};
+  --bs-link-hover-color: #{$brand-teal};
+}

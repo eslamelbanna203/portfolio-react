@@ -1,0 +1,33 @@
+﻿.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--app-text);
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: rgba(var(--bs-primary-rgb), 0.15);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--app-accent);
+    outline-offset: 2px;
+  }
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+  --bs-btn-color: #{$brand-teal};
+  --bs-btn-border-color: #{$brand-teal};
+  --bs-btn-hover-color: #{$brand-navy};
+  --bs-btn-hover-bg: #{$brand-teal};
+  --bs-btn-hover-border-color: #{$brand-teal};
+  --bs-btn-active-color: #{$brand-navy};
+  --bs-btn-active-bg: #{$brand-teal};
+  --bs-btn-active-border-color: #{$brand-teal};
+}

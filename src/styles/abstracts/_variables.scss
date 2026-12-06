@@ -1,0 +1,25 @@
+// Imported BEFORE Bootstrap's variables, so these override Bootstrap's !default values.
+
+// ----- Brand palette -----
+$brand-teal: #20c997; // accent (use on dark backgrounds)
+$brand-teal-dark: #0b7a5a; // accessible on white (contrast ~5.3:1)
+$brand-navy: #033b4a;
+
+// ----- Bootstrap overrides -----
+$primary: $brand-teal-dark;
+$body-color: $brand-navy;
+$link-decoration: none;
+$enable-shadows: false;
+$border-radius: 0.5rem;
+
+$font-family-sans-serif: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Saira", $font-family-sans-serif;
+$headings-font-weight: 600;
+
+// Same 1100px container as the old site
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1100px,
+);

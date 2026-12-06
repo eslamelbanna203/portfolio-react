@@ -1,0 +1,28 @@
+﻿.section {
+  @include section-padding(5rem);
+  background-color: var(--app-bg);
+  @include theme-transition;
+
+  &--alt {
+    background-color: var(--app-surface);
+  }
+
+  &__head {
+    margin-bottom: 2.5rem;
+  }
+
+  &__title {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  &__line {
+    display: block;
+    width: 100px;
+    height: 3px;
+    margin-inline: auto;
+    border-radius: 2px;
+    background-color: var(--app-accent);
+  }
+}

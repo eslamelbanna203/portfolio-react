@@ -1,0 +1,35 @@
+﻿.about {
+  &__heading {
+    margin-bottom: 1.25rem;
+    font-size: 1.6rem;
+  }
+
+  &__text {
+    margin-bottom: 1.25rem;
+    color: var(--app-muted);
+    line-height: 1.8;
+  }
+
+  &__details {
+    margin: 0;
+  }
+
+  &__item {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--app-border);
+  }
+
+  &__label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--app-muted);
+  }
+
+  &__value {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}

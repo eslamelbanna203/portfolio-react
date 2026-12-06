@@ -1,0 +1,50 @@
+﻿.timeline {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding-left: 1.75rem;
+  border-left: 2px solid var(--app-border);
+
+  &__item {
+    position: relative;
+    padding-bottom: 2rem;
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    // the dot on the line
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0.4rem;
+      left: calc(-1.75rem - 8px);
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--app-accent);
+    }
+  }
+
+  &__period {
+    margin-bottom: 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--app-accent);
+  }
+
+  &__title {
+    margin-bottom: 0.15rem;
+    font-size: 1.2rem;
+  }
+
+  &__subtitle {
+    margin-bottom: 0.5rem;
+    color: var(--app-muted);
+  }
+
+  &__text {
+    margin: 0;
+    color: var(--app-muted);
+  }
+}

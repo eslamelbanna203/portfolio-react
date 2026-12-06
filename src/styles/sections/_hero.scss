@@ -1,0 +1,58 @@
+﻿.hero {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 6rem 0 3rem;
+  background-color: var(--app-surface);
+  @include theme-transition;
+
+  &__eyebrow {
+    margin-bottom: 0.25rem;
+    color: var(--app-accent);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  &__name {
+    font-size: clamp(2.25rem, 6vw, 3.75rem);
+    margin: 0;
+  }
+
+  &__title {
+    min-height: 2rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+  }
+
+  &__cursor {
+    color: var(--app-accent);
+    animation: blink 0.8s steps(1) infinite;
+  }
+
+  &__headline {
+    margin-bottom: 0;
+    color: var(--app-muted);
+  }
+
+  &__image {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: top;
+    border: 5px solid var(--app-bg);
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 3px var(--app-accent),
+      0 1.25rem 2rem rgb(0 0 0 / 24%);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}

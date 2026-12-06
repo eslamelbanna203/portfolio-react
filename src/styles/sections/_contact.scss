@@ -1,0 +1,53 @@
+﻿.contact {
+  &__heading {
+    margin-bottom: 0.75rem;
+    font-size: 1.6rem;
+  }
+
+  &__text {
+    color: var(--app-muted);
+  }
+
+  &__list {
+    margin-block: 1.5rem;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    svg {
+      color: var(--app-accent);
+    }
+  }
+
+  &__form {
+    padding: 2rem;
+    background-color: var(--app-bg);
+    border: 1px solid var(--app-border);
+    border-radius: $border-radius * 2;
+    @include theme-transition;
+  }
+
+  // FormSubmit honeypot: kept in the form but hidden from people.
+  &__honey {
+    position: absolute;
+    clip: rect(0, 0, 0, 0);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  &__status {
+    min-height: 1.5rem;
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    color: var(--app-accent);
+
+    &.is-error {
+      color: var(--bs-danger);
+    }
+  }
+}
